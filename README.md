@@ -6,7 +6,7 @@ Abra a nota enquanto conversa com o Claude. Peça para encontrar uma frase ou at
 
 1. No Claude Desktop, abra **Personalizar → Plugins → Adicionar → Adicionar marketplace**.
 2. Cole `giulianoo0/fuhow-claude`. Escolha **Notas do fūhow** e clique em **Adicionar**.
-3. Em **Conectores** do plugin, clique em **Conectar**. Entre com a mesma conta GitHub ou Apple que usa no fūhow. Confira a conta e o destino, depois clique em **Permitir**.
+3. Em **Conectores** do plugin, clique em **Conectar**. Entre com a mesma conta Google, GitHub ou Apple que usa no fūhow. Confira a conta e o destino, depois clique em **Permitir**.
 
 Se o marketplace estiver vazio, baixe [fuhow-notas.zip](https://github.com/giulianoo0/fuhow-claude/releases/latest/download/fuhow-notas.zip) e selecione **Adicionar → Enviar plugin**. Use uma das duas formas.
 
