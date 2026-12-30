@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fuhow": {
+      "type": "http",
+      "url": "https://fuhow-api.1luig.workers.dev/mcp"
+    }
+  }
+}

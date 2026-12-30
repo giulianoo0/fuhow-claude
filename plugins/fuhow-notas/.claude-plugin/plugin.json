@@ -1,0 +1,9 @@
+{
+  "name": "fuhow-notas",
+  "displayName": "Notas do fūhow",
+  "version": "0.2.0",
+  "description": "Abra uma nota ao lado da conversa, encontre trechos e edite só o que precisa mudar.",
+  "author": { "name": "flashZ" },
+  "homepage": "https://github.com/giulianoo0/fuhow-claude",
+  "keywords": ["fuhow", "notas", "documentos", "MCP"]
+}

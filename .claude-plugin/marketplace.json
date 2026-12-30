@@ -1,0 +1,13 @@
+{
+  "name": "fuhow-claude",
+  "owner": { "name": "flashZ" },
+  "metadata": { "description": "Notas do fūhow para o Claude Desktop e o Cowork." },
+  "plugins": [
+    {
+      "name": "fuhow-notas",
+      "source": "./plugins/fuhow-notas",
+      "description": "Abra, busque e edite notas do fūhow dentro do Claude.",
+      "category": "productivity"
+    }
+  ]
+}
